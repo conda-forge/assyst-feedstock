@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: assyst
-  version: "1.0.0"
+  version: "1.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/assyst-${{ version }}.tar.gz
-  sha256: 93d90c6c31966cb525edbe001b160f58e33df0e140b979377ce473f8ecfd2b72
+  sha256: 9e4be4d9bbd5870c43373e73e20640ed26f07e3ef726925f5b4e22a9d2aff1c2
 
 build:
   number: 0
