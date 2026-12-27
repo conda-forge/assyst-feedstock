@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: assyst
-  version: "1.1.0"
+  version: "1.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/assyst-${{ version }}.tar.gz
-  sha256: 9e4be4d9bbd5870c43373e73e20640ed26f07e3ef726925f5b4e22a9d2aff1c2
+  sha256: 920a1c4694fd0879bda991bd88c0aa514da51a4426bcbc764b046f166c154b80
 
 build:
   number: 0
@@ -33,7 +33,7 @@ requirements:
     - matplotlib-base >=3.8,<4
     - numpy >=1.26,<3
     - pandas >=2.2,<4
-
+    - pymatgen >=2024.3.1,<=2026.10.24
 tests:
   - python:
       imports:
